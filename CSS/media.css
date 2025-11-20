@@ -1,0 +1,98 @@
+@media (min-width: 1400px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1241px;
+    }
+}
+
+           /* mobile and tablet  */
+@media only screen and (min-width:0px) and (max-width:991px) {
+    .bookbtn {
+        display: none;
+    }
+    
+    .navigations > ul > li span{
+        display: none;
+    }
+    .menu-icons {
+        position: absolute;
+        right: 4rem;
+    }
+    .bars  {
+        display: inline-block;
+    }
+    .hero-section > h1 {
+        font-size: 45px;
+    }
+    .slider-wrapper {
+        display: none;
+    }
+    .comment-portion {
+        margin-top: 3rem;
+    }
+
+
+}
+  /* mobile  */
+
+@media only screen and (min-width:0px) and (max-width:768px) {
+    .peak > a {
+        display: none;
+    }
+    .image-area {
+        display: none;
+    }
+    .hero-section > h1 {
+        font-size: 35px;
+    }
+    .btn-2 {
+        display: none;
+    }
+    .ad-tag  {
+        background-color: #EE5E3B;
+    }
+    .top-bookbtn {
+        display: block;
+        font-size: 14px;
+    }
+    .hero-section > h1 {
+        font-size: 35px;
+    }
+    .image-area {
+        position: relative;
+        min-height: 22rem;
+    }
+    .package-details {
+        width: 100%;
+    }
+}
+@media only screen and (min-width:0px) and (max-width:575px) {
+    .hero-image > img {
+        transform: translateX(20%);
+        height: 250px;
+    }
+    .image-back > img {
+        height: 200px;
+    }
+    .head-social {
+        font-size: 14px;
+    }
+    .top-bookbtn {
+        padding: 8px 15px;
+    }
+    .head-social {
+        display: none;
+    }
+    
+
+}
+
+              /* tablet  */
+@media only screen and (min-width:768px) and (max-width:992px) {
+    .hero-image > img {
+        transform: translateX(35%);
+    }
+    .image-back > img {
+        right: 15%;
+    }
+  
+}

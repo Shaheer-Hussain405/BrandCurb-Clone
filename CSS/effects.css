@@ -1,0 +1,67 @@
+
+
+/* ZIPPER EFFECTS  */
+
+.zipper-effect {
+    position: relative;
+}
+.zipper-effect span::after {
+    content: "";
+    position: absolute;
+    top: 90%;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background-color:#007873;
+    z-index: -10;
+    transition: all 250ms ease;
+    animation-name: slide;
+    animation-timing-function: ease-out;
+    animation-duration: 1.2s;
+    animation-iteration-count: 1;
+}
+@keyframes slide {
+    0% {
+        width: 1%;
+    }
+    100% {
+        width: 100%;
+    }
+}
+
+.zipper-effect-hvr:hover span:after {
+    height: 100%;
+    top: 0%;   
+}
+
+.zipper-effect-red {
+    position: relative;
+}
+.zipper-effect-red span::after {
+    content: "";
+    position: absolute;
+    top: 90%;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background-color:#EE5E3B;
+    z-index: -10;
+    transition: all 250ms ease;
+    animation-name: slide;
+    animation-timing-function: ease-out;
+    animation-duration: 1.2s;
+    animation-iteration-count: 1;
+}
+@keyframes slide {
+    0% {
+        width: 1%;
+    }
+    100% {
+        width: 100%;
+    }
+}
+
+.zipper-effect-hvr:hover span:after {
+    height: 100%;
+    top: 0%;   
+}
